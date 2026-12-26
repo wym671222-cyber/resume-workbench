@@ -3,7 +3,7 @@
   "name": "简历对位",
   "nameEn": "Resume and Job Description Matcher",
   "description": "用虚构岗位和示例简历练习 JD 拆解、经历证据核对、排版和面试准备。Resume matching, job description analysis and interview preparation demo.",
-  "summary": "按岗位描述梳理要求、优化简历和准备面试。资料保存在当前浏览器。",
+  "summary": "按岗位描述梳理要求、优化简历和准备面试。 体验版刷新后清空输入。",
   "repository": "https://github.com/wym671222-cyber/resume-workbench",
   "homepage": "https://wym671222-cyber.github.io/resume-workbench/",
   "topics": [
@@ -54,7 +54,7 @@
   "limitations": "GitHub Pages 版使用本地示例分析，刷新页面会清空输入。请只使用虚构材料，勿上传真实简历或联系方式。匹配结果用于辅助核对，经历和数字须由本人确认。",
   "catalogue": {
     "titleEn": "Resume Workbench",
-    "summaryEn": "Analyze job descriptions, tailor your resume, and prepare for interviews. Your data stays in your browser by default.",
+    "summaryEn": "Analyze a sample job description and compare it with a fictional resume. Refreshing clears the inputs.",
     "description": "支持粘贴岗位截图、生成一页 A4 投递稿和导出 PDF。本地分析在浏览器内运行。",
     "descriptionEn": "Paste job screenshots, draft a targeted one-page resume, and export to PDF. Local analysis runs in your browser."
   }
