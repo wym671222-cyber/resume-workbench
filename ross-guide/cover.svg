@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 220" width="1120" height="220" role="img" aria-label="简历对位">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#17233c" opacity=".13"/></pattern></defs>
+<rect x="4" y="4" width="1112" height="212" rx="24" fill="#ffcf56" stroke="#17233c" stroke-width="5"/>
+<path fill="url(#dots)" d="M18 16h1084v188H18z"/>
+<g stroke="#17233c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="44" y="44" width="144" height="144" rx="24" fill="#17233c"/><rect x="38" y="36" width="144" height="144" rx="24" fill="#fff9ed"/>
+<g transform="translate(58 56) scale(1.62)" stroke-width="2.6"><g transform="rotate(-7 32 32)"><rect fill="#426be1" x="16" y="9" width="37" height="50" rx="4"/><rect fill="#fffef9" x="11" y="5" width="37" height="50" rx="4"/><circle cx="24" cy="18" r="5" fill="#ffcf56"/><path d="M16 29C16 21 32 21 32 29ZM36 17H42M36 23H42M18 37H39M18 43H30"/></g><circle fill="#70dbcd" cx="46" cy="45" r="13"/><path stroke-width="3" d="M40 45L44 49L53 40"/></g>
+<path d="M1034 36 Q1036 72 1070 74 Q1036 76 1034 112 Q1032 76 998 74 Q1032 72 1034 36Z" fill="#fffef9"/>
+<path d="M983 118 Q984 138 1002 139 Q984 141 983 160 Q981 141 962 139 Q981 138 983 118Z" fill="#71d8ca"/></g>
+<g font-family="Arial,'PingFang SC','Microsoft Yahei',sans-serif" font-weight="bold" fill="#17233c">
+<text x="222" y="59" font-size="20" letter-spacing="3">ROSS WANG   /   PERSONAL EXPLORATIONS</text>
+<text x="220" y="127" font-size="52">简历对位</text>
+<text x="222" y="173" font-size="26">Resume and Job Description Matcher</text></g></svg>

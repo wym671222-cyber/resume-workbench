@@ -1,0 +1,18 @@
+# 简历对位 · Resume and Job Description Matcher
+
+> 用虚构岗位和示例简历练习 JD 拆解、经历证据核对、排版和面试准备。Resume matching, job description analysis and interview preparation demo.
+
+## Documentation
+
+- [README](https://github.com/wym671222-cyber/resume-workbench/blob/main/README.md)
+- [Agent guide](https://github.com/wym671222-cyber/resume-workbench/blob/main/AGENTS.md)
+- [Project metadata](https://github.com/wym671222-cyber/resume-workbench/blob/main/project.json)
+- [Live app](https://wym671222-cyber.github.io/resume-workbench/)
+
+## Entry points
+
+- [index.html](https://github.com/wym671222-cyber/resume-workbench/blob/main/index.html) 体验版入口及前端资源引用
+- [editor.html](https://github.com/wym671222-cyber/resume-workbench/blob/main/editor.html) 跳转到简历编辑区
+- [editor/index.html](https://github.com/wym671222-cyber/resume-workbench/blob/main/editor/index.html) 编辑区目录入口
+- [LICENSE.txt](https://github.com/wym671222-cyber/resume-workbench/blob/main/LICENSE.txt) 上游项目许可文本
+- [THIRD-PARTY-NOTICES.txt](https://github.com/wym671222-cyber/resume-workbench/blob/main/THIRD-PARTY-NOTICES.txt) 第三方软件与许可清单

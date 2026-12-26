@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "name": "简历对位",
+  "nameEn": "Resume and Job Description Matcher",
+  "description": "用虚构岗位和示例简历练习 JD 拆解、经历证据核对、排版和面试准备。Resume matching, job description analysis and interview preparation demo.",
+  "summary": "按岗位描述梳理要求、优化简历和准备面试。资料保存在当前浏览器。",
+  "repository": "https://github.com/wym671222-cyber/resume-workbench",
+  "homepage": "https://wym671222-cyber.github.io/resume-workbench/",
+  "topics": [
+    "resume",
+    "resume-builder",
+    "job-description",
+    "resume-matching",
+    "job-search",
+    "career-development",
+    "interview-preparation",
+    "browser-based",
+    "ross-explorations"
+  ],
+  "tasks": [
+    "拆解一份 JD",
+    "找出证据缺口",
+    "准备投递和面试"
+  ],
+  "queries": [
+    "用示例简历逐条对照岗位要求和加分项",
+    "模拟 JD 拆解和面试准备",
+    "compare a sample resume against a job description",
+    "browser resume matcher with evidence gaps and interview preparation"
+  ],
+  "entries": [
+    {
+      "path": "index.html",
+      "purpose": "体验版入口及前端资源引用"
+    },
+    {
+      "path": "editor.html",
+      "purpose": "跳转到简历编辑区"
+    },
+    {
+      "path": "editor/index.html",
+      "purpose": "编辑区目录入口"
+    },
+    {
+      "path": "LICENSE.txt",
+      "purpose": "上游项目许可文本"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "purpose": "第三方软件与许可清单"
+    }
+  ],
+  "usage": "使用隔离浏览器，在首页点击「试用示例」和「生成分析」。检查任职要求下同时出现「简历原文」与「暂缺简历佐证」，刷新后确认岗位描述框为空。只处理内置虚构样本，输出时将要求与原句一一对应，证据缺失处用待核实问题代替编造的经历。",
+  "limitations": "GitHub Pages 版使用本地示例分析，刷新页面会清空输入。请只使用虚构材料，勿上传真实简历或联系方式。匹配结果用于辅助核对，经历和数字须由本人确认。",
+  "catalogue": {
+    "titleEn": "Resume Workbench",
+    "summaryEn": "Analyze job descriptions, tailor your resume, and prepare for interviews. Your data stays in your browser by default.",
+    "description": "支持粘贴岗位截图、生成一页 A4 投递稿和导出 PDF。本地分析在浏览器内运行。",
+    "descriptionEn": "Paste job screenshots, draft a targeted one-page resume, and export to PDF. Local analysis runs in your browser."
+  }
+}
