@@ -7,7 +7,10 @@
 - [README](https://github.com/wym671222-cyber/resume-workbench/blob/main/README.md)
 - [Agent guide](https://github.com/wym671222-cyber/resume-workbench/blob/main/AGENTS.md)
 - [Project metadata](https://github.com/wym671222-cyber/resume-workbench/blob/main/project.json)
-- [Live app](https://wym671222-cyber.github.io/resume-workbench/)
+- [Project on aiross.wang](https://aiross.wang/projects/resume-workbench)
+- [Live app](https://resume.aiross.wang/)
+- [Example](https://wym671222-cyber.github.io/resume-workbench/)
+- [GitHub Pages](https://wym671222-cyber.github.io/resume-workbench/)
 
 ## Entry points
 
