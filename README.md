@@ -1,6 +1,6 @@
-# [![简历对位 · Resume and Job Description Matcher · 对照一份岗位和简历](ross-guide/cover.svg)](https://resume.aiross.wang/)
+# [![简历对位 · Resume and Job Description Matcher · 核对岗位要求](ross-guide/cover.svg)](https://resume.aiross.wang/)
 
-**[对照一份岗位和简历 ↗](https://resume.aiross.wang/)** · [个人主页](https://aiross.wang/projects/resume-workbench) · [GitHub 版](https://wym671222-cyber.github.io/resume-workbench/)
+**[核对岗位要求 ↗](https://resume.aiross.wang/)** · [个人主页](https://aiross.wang/projects/resume-workbench) · [GitHub 版](https://wym671222-cyber.github.io/resume-workbench/)
 
 岗位要求「完整交付过 AI 产品」，简历里写着「组织了 12 位客服试用知识库」。这句话能证明你做过试点，离证明完整交付还差什么？打开简历对位，用一份虚构简历逐条找证据。
 
